@@ -98,6 +98,7 @@
         <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
           <a href="#research">Research</a>
           <a href="#experience">Experience</a>
+          <a href="#publications">Manuscript</a>
           <a href="#projects">Projects</a>
           <a href="#education">Education</a>
           <a href="#contact">Contact</a>
@@ -124,8 +125,8 @@
             </p>
             <p class="hero-summary">
               My work spans agentic presentation systems, coronary geometry and
-              CT–DSA registration, scientific machine learning, and embodied
-              sensing. I care about systems that remain useful when data,
+              CT–DSA registration, scientific machine learning, and VLA
+              post-training on real robots. I care about systems that remain useful when data,
               geometry, and tools become messy in the real world.
             </p>
 
@@ -136,8 +137,9 @@
                 href="assets/cv/Chen_Yihao_CV.pdf"
                 download="Chen_Yihao_CV.pdf"
               >
-                Download CV
+                Download CV (EN)
               </a>
+              <a class="button button-secondary" href="assets/cv/Chen_Yihao_CV_CN.pdf" download="Chen_Yihao_CV_CN.pdf">中文简历</a>
             </div>
 
             <ul class="hero-links" aria-label="Contact and profile links">
@@ -161,7 +163,7 @@
             </div>
             <figcaption>
               <span class="portrait-index">01</span>
-              <span>Theoretical &amp; Applied Mechanics<br />Robotics coursework</span>
+              <span>Theoretical &amp; Applied Mechanics<br />Robotics Engineering (dual-degree program)</span>
             </figcaption>
           </figure>
         </div>
@@ -211,8 +213,8 @@
               <p class="focus-number">03</p>
               <h3>Robotics &amp; embodied intelligence</h3>
               <p>
-                Multimodal sensing, perception–action systems, kinematics, and
-                real-world debugging across hardware and software.
+                VLA post-training with self-collected demonstrations, perception–action
+                systems, kinematics, and real-world robot evaluation.
               </p>
               <ul class="tag-list" aria-label="Robotics topics">
                 <li>Perception</li>
@@ -233,7 +235,7 @@
 
           <div class="timeline">
             <article class="timeline-item">
-              <div class="timeline-date">Jul 2026 — Present</div>
+              <div class="timeline-date">Jul 2026 — Aug 2026</div>
               <div class="timeline-body">
                 <p class="timeline-org">Microsoft Research Asia · Media Computing Group</p>
                 <h3>Research Intern, Agentic Presentation Systems</h3>
@@ -250,6 +252,16 @@
                     relevance, cross-slide coherence, and editability.
                   </li>
                 </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-date">Feb 2026 — Present</div>
+              <div class="timeline-body">
+                <p class="timeline-org">University of Michigan · Remote Research Collaboration</p>
+                <h3>CCTA Foundation Model Research</h3>
+                <p class="timeline-meta">Research collaboration with Yan-Ran Joyce Wang</p>
+                <ul><li>Contribute data management and format conversion to an ongoing coronary CT angiography foundation-model effort, exploring how imaging representations connect to downstream tasks.</li></ul>
               </div>
             </article>
 
@@ -326,6 +338,20 @@
         </div>
       </section>
 
+      <section class="section section-paper" id="publications" aria-labelledby="publications-title">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="section-kicker">Submitted manuscript</p>
+            <h2 id="publications-title">Learning reliable vascular structure.</h2>
+          </div>
+          <article class="resume-block">
+            <h3>Seen but Not Connected: Recovering Vessel Trees Below the Threshold</h3>
+            <p><strong>Yihao Chen</strong> and Xuefeng Wang · Submitted to CVPR 2027</p>
+            <p>I proposed separating vessel path selection from branch width estimation to recover connected vessel trees from fixed probability maps, and conducted the paper's experiments, including baseline training, controlled comparisons, and ablations.</p>
+          </article>
+        </div>
+      </section>
+
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="shell">
           <div class="section-heading section-heading-split">
@@ -340,6 +366,17 @@
           </div>
 
           <div class="project-grid">
+            <article class="project-card project-card-wide project-card-textual">
+              <div class="project-system" aria-hidden="true">
+                <span>Collect</span><i></i><span>Fine-tune</span><i></i><span>Evaluate</span>
+              </div>
+              <div class="project-copy">
+                <p class="project-type">Embodied AI · Data collection &amp; training assistance</p>
+                <h3>VLA Post-training on SO-ARM101</h3>
+                <p>Participated in collecting 200 approximately 60-second demonstrations and assisted full-parameter fine-tuning of a vision-language-action policy for flipping smooth mahjong tiles on SO-ARM101 without anti-slip measures. The work connects demonstration quality, policy adaptation, and real-robot evaluation.</p>
+                <ul class="tag-list" aria-label="VLA project methods"><li>VLA</li><li>Full-parameter fine-tuning</li><li>SO-ARM101</li></ul>
+              </div>
+            </article>
             <article class="project-card project-card-wide">
               <a
                 class="project-visual project-visual-contain"
@@ -597,7 +634,7 @@
                 <p>Sep 2023 — Expected Jun 2027</p>
               </div>
               <p>
-                Second-major coursework in Robotics Engineering. Selected courses:
+                Dual-degree program in Mechanics and Robotics Engineering. GPA: 3.624/4.0, ranked 19/55 through the third academic year. Selected courses:
                 Data Structures and Algorithms (100/100), Introduction to Machine
                 Learning (96/100), Robotics Laboratory I (95/100), Ordinary
                 Differential Equations (92.5/100), Mathematical Statistics (90/100),
@@ -610,6 +647,9 @@
             <p class="section-kicker">Honors &amp; awards</p>
             <h2 id="awards-title">Selected recognition</h2>
             <ol>
+              <li><span>Mechanics 1995 Cohort Alumni Scholarship, Peking University</span><time datetime="2026">2026</time></li>
+              <li><span>Hai Wen Scholarship, Peking University</span><time datetime="2025">2025</time></li>
+              <li><span>Merit Student, Peking University</span><time>2025–2026</time></li>
               <li>
                 <span>Award for Academic Excellence</span>
                 <time datetime="2024">2024</time>
@@ -729,7 +769,7 @@
     <footer class="site-footer">
       <div class="shell footer-grid">
         <p>© <span data-year>2026</span> Chen Yihao</p>
-        <p>Last updated August 2026 · Built as a lightweight static site</p>
+        <p>Last updated November 2026 · Built as a lightweight static site</p>
         <a href="#top">Back to top ↑</a>
       </div>
     </footer>

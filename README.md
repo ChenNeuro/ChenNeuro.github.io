@@ -5,9 +5,12 @@ A lightweight, dependency-free academic homepage prepared for
 
 ## Source of truth
 
-The visible biography and CV sections were transcribed from the claim-safe
-research CV dated 2026-08-06. When facts change, update both `index.html` and
-`assets/cv/Chen_Yihao_CV.pdf` in the same commit.
+Updated 2026-11-22 from the English research CV dated 2026-11-21 v2 and the
+Chinese research-internship CV dated 2026-11-22. Recent VLA contributions and
+research roles reflect the applicant’s confirmations. The manuscript is submitted,
+not accepted. When facts change, update the page and downloadable CVs together.
+The English CV and Chinese CV have separate version dates; the Chinese version
+contains the newly added VLA project.
 
 ## Local preview
 

@@ -112,6 +112,7 @@ const expectedFiles = [
   "README.md",
   "assets/css/styles.css",
   "assets/cv/Chen_Yihao_CV.pdf",
+  "assets/cv/Chen_Yihao_CV_CN.pdf",
   "assets/images/og.png",
   "assets/images/profile.jpg",
   "assets/images/project-agentic.webp",
